@@ -1,12 +1,17 @@
 # Training plots
-src/training_results/plots/
+src/training_results/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
 
+standin.ipynb
+
 # C extensions
 *.so
+artifacts/
+notebooks\~$observations.xlsx
+notebooks/observations.xlsx
 
 # docs
 docs/
